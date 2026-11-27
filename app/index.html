@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DealBeacon — Real Black Friday deals, checked</title>
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<header class="topbar"><div class="wrap">
+  <a class="brand" href="#/">Deal<em>Beacon</em></a>
+  <p class="tagline">Real Black Friday &amp; Cyber Monday deals, found and checked by an agent on Nov 27, 2026 — every price read in a source that names the store.</p>
+</div></header>
+<div class="filters"><div class="wrap">
+  <div class="field grow"><label for="search">Search</label><input id="search" type="search" placeholder="Try “headphones”, “TV”, “Dyson”…"></div>
+  <div class="field"><label for="category">Category</label><select id="category"><option value="">All categories</option></select></div>
+  <div class="field"><label for="store">Store</label><select id="store"><option value="">All stores</option></select></div>
+  <div class="field"><label for="minoff">Min. discount</label><select id="minoff">
+    <option value="">Any discount</option><option value="10">10% or more</option><option value="20">20% or more</option><option value="30">30% or more</option><option value="50">50% or more</option>
+  </select></div>
+  <div class="field"><label for="sort">Sort by</label><select id="sort">
+    <option value="discount">Biggest discount first</option><option value="saved">Most dollars saved</option><option value="low">Price: low to high</option><option value="high">Price: high to low</option><option value="store">Store A–Z</option>
+  </select></div>
+  <button class="btn" id="clear" type="button">Clear</button>
+</div></div>
+<main>
+  <p class="stats" id="count"></p>
+  <div id="app"></div>
+</main>
+<footer><div class="wrap">
+  <h2>How these deals were checked</h2>
+  <p>Every deal on this board was found and checked by the agent that built it on Nov 27, 2026, reading the sale price and the usual price in a deals source that names the store (retailer releases and deal roundups). Each card shows when it was checked and where the price was read, and links to the product at that store. Prices move during Black Friday week — the store page is the final word.</p>
+  <p>The verdict on each deal comes only from its discount against the usual price: 50%+ is a deep cut, 30%+ a strong deal, 15%+ a good deal, 10%+ a modest deal, under 10% a routine sale. No deal here is invented, and no price is a guess.</p>
+</div></footer>
+</body>
+</html>
